@@ -4,6 +4,7 @@ This guide is to give you an insight and better understanding into how templates
 
 So let's get started, shall we? Keep in mind however, that this guide is (for now) constantly updated and under construction, and not final to this day. 
 
+
 ## What is Silverfin Templating Language? 
 
 The Silverfin Templating Language (= **STL**) is used in Silverfin to render data. Text, account and reconciliation templates in Silverfin, are all based upon STL.  
@@ -16,3 +17,8 @@ In short, Markdown is used for styling data (f.i. to put **this text as bold**).
 This guide aims to explain how these technologies can be used to create templates and texts and can be used as a reference to see where STL differs from the original technologies. Features from Liquid or Markdown that are not explicitly mentioned in this guide might work, but are not officially supported. So we use these technologies, but we sometimes make our own coding language from it in Silverfin. If that is the case, we'll explicitly point that out in this guide.
 
 But let's start from the beginning. 
+
+***Table of contents***
+Markdown
+
+
