@@ -1,6 +1,4 @@
-# Markdown
-
-## Basic styling
+# Basic styling
 
 STL supports basic styling of text
 
@@ -83,7 +81,7 @@ Mark the -> & <- that lets you center some text.
 
 <br>
 
-## Tables
+# Tables
 
 A table is mainly constructed with `|`. It consists of an optional header line that defines the markup of the table, and rows. A simple table can look like this:
 
