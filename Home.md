@@ -20,6 +20,6 @@ But let's start from the beginning.
 
 **Table of contents**
 
-[Markdown](https://github.com/svengetsilverfincom/sf-templates/wiki/Markdown---styling-basics)
+[Markdown](https://github.com/svengetsilverfincom/sf-templates/wiki/Markdown)
 
 
