@@ -11,11 +11,42 @@ STL supports basic styling of text
 | Underline   | `_ _`   | `_This is underlined text_`  | ![](https://github.com/svengetsilverfincom/sf-templates/blob/master/images/style_underlined.png)
 | Bold & Italic & Underlined | `***_ _***` | `***_This is bold, italic and underlined_***` |  ![](https://github.com/svengetsilverfincom/sf-templates/blob/master/images/style_bold_italic_underlined.png)
 
-We have other styling possibilities as well, that could be handy if we wish to create our own text template: 
+We have other styling possibilities as well, that could be handy if we wish to create our own text template:
 
-’’’
-test
-’’’
+If we put following text: 
+
+```
+This is sentence 1. 
+
+
+And this is 2. 
+```
+
+Notice that between those 2 sentences, there are 2 blank lines, but the output in Silverfin will be: 
+
+>This is sentence 1. 
+
+>And this is 2. 
+
+There's only 1 blank line between the 2 sentences; no matter how many blank lines you put, it will always be rendered to 1 blank line. 
+
+To create more space between 2 texts, you could use a _<br>_ : 
+```
+This is sentence 1. 
+
+<br>
+
+And this is 2. 
+```
+
+Creates following: 
+>This is sentence 1. 
+>
+>
+>
+>And this is 2. 
+
+
 
 
 ### Tables
