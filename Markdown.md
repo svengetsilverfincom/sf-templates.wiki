@@ -81,7 +81,7 @@ If you want to give a title to a text, you could do something like this:
 
 Mark the -> & <- that lets you center some text. 
 
-
+<br>
 
 ## Tables
 
