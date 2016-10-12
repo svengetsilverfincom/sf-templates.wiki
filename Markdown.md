@@ -69,6 +69,14 @@ You can even quickly number a list, without numbering all those lines:
 1. taxes 
 1. accounts
 
+If you want to give a title to a text, you could do something like this:
+```
+---------------------
+
+->Title<-
+
+---------------------
+```
 
 
 ### Tables
