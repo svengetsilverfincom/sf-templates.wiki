@@ -77,7 +77,9 @@ If you want to give a title to a text, you could do something like this:
 
 ---------------------
 ```
+![](https://github.com/svengetsilverfincom/sf-templates/blob/master/images/Titel%20gecentreerd.png)
 
+Mark the -> & <- that lets you center some text. 
 
 ### Tables
 
