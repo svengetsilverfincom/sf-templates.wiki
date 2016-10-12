@@ -83,6 +83,8 @@ Mark the -> & <- that lets you center some text.
 
 # Tables
 
+A table will be used quite often, because it lets you align text in columns (f.i. if you want to compare 2 book years).
+
 A table is mainly constructed with `|`. It consists of an optional header line that defines the markup of the table, and rows. A simple table can look like this:
 
 ```
@@ -92,15 +94,17 @@ A table is mainly constructed with `|`. It consists of an optional header line t
 | 2nd row content| other 2nd row content |
 ```
 
-* **Before and after a table there must's an empty line.**
+* **Before and after a table there must be an empty line!**
 * Alignment of the `|` is not necessary and only allows for better reading.
 * The table header is optional
 
-Alignment is done by adding semi colons to the table header:
+Alignment for a column is done by adding semi colons to the table header:
 
 ```
 |:-----------------:|----------------------:|:----------------|
 | centered content  | right aligned content | left aligned content (default)
 ```
+
+
 
 
