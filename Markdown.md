@@ -9,6 +9,8 @@ STL supports basic styling of text
 | Underline   | `_ _`   | `_This is underlined text_`  | ![](https://github.com/svengetsilverfincom/sf-templates/blob/master/images/style_underlined.png)
 | Bold & Italic & Underlined | `***_ _***` | `***_This is bold, italic and underlined_***` |  ![](https://github.com/svengetsilverfincom/sf-templates/blob/master/images/style_bold_italic_underlined.png)
 
+<br>
+
 We have other styling possibilities as well, that could be handy if we wish to create our own text template:
 
 If we put following text: 
@@ -104,6 +106,9 @@ Alignment for a column is done by adding semi colons to the table header:
 |:-----------------:|----------------------:|:----------------|
 | centered content  | right aligned content | left aligned content (default)
 ```
+
+Let's look into it, in more detail. 
+
 
 
 
