@@ -21,6 +21,7 @@ But let's start from the beginning.
 **Table of contents**
 
 [Markdown](https://github.com/svengetsilverfincom/sf-templates/wiki/Markdown)
+
 [Liquid](https://github.com/svengetsilverfincom/sf-templates/wiki/Liquid)
 
 
