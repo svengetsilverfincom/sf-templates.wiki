@@ -30,7 +30,7 @@ Notice that between those 2 sentences, there are 2 blank lines, but the output i
 
 There's only 1 blank line between the 2 sentences; no matter how many blank lines you put, it will always be rendered to 1 blank line. 
 
-To create more space between 2 texts, you could use a _<br>_ : 
+To create more space between 2 texts, you could use a  : 
 ```
 This is sentence 1. 
 
@@ -40,12 +40,34 @@ And this is 2.
 ```
 
 Creates following: 
->This is sentence 1. 
->
->
->
->And this is 2. 
 
+This is sentence 1.
+
+<br>
+
+And this is 2. 
+
+Here's how you could list things: 
+```
++ closure fiscal year 
++ taxes
+  - vat
+  - belcotax
+```
++ closure fiscal year 
++ taxes
+  - vat
+  - belcotax
+
+You can even quickly number a list, without numbering all those lines: 
+```
+1. reporting 
+1. taxes 
+1. accounts
+```
+1. reporting 
+1. taxes 
+1. accounts
 
 
 
