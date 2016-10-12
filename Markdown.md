@@ -1,4 +1,4 @@
-# Styling
+# Markdown
 
 ## Basic styling
 
@@ -81,7 +81,9 @@ If you want to give a title to a text, you could do something like this:
 
 Mark the -> & <- that lets you center some text. 
 
-### Tables
+
+
+## Tables
 
 A table is mainly constructed with `|`. It consists of an optional header line that defines the markup of the table, and rows. A simple table can look like this:
 
