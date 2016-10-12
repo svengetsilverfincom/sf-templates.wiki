@@ -19,6 +19,7 @@ This guide aims to explain how these technologies can be used to create template
 But let's start from the beginning. 
 
 ***Table of contents***
-Markdown
+
+[Markdown](https://github.com/svengetsilverfincom/sf-templates/wiki/Markdown---styling-basics)
 
 
